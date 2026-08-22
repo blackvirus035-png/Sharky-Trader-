@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Trading Insights & Lowest-Cost Exchange</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #0b1118; color: #ffffff; padding: 20px; }
+        .container { max-width: 500px; margin: 0 auto; text-align: center; }
+        
+        .card {
+            background: linear-gradient(145deg, #0e1e25, #071317);
+            border: 1px solid #1a3b47;
+            border-radius: 16px;
+            padding: 24px;
+            margin-top: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+        .brand { font-size: 22px; font-weight: bold; color: #00d2c4; letter-spacing: 1px; }
+        .sub-brand { font-size: 13px; color: #94a3b8; margin-top: 4px; }
+        .badge { background: #132b35; color: #00d2c4; display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: 12px; margin: 15px 0; }
+        .profit { font-size: 32px; font-weight: bold; color: #00e676; margin-bottom: 15px; }
+        
+        .stats { display: flex; justify-content: space-around; margin: 15px 0; border-top: 1px solid #1a3b47; border-bottom: 1px solid #1a3b47; padding: 12px 0; }
+        .stat-item h4 { font-size: 12px; color: #94a3b8; }
+        .stat-item p { font-size: 18px; font-weight: bold; }
+        
+        .referral-box { background: #07151a; border: 1px dashed #00d2c4; border-radius: 8px; padding: 10px; margin: 15px 0; font-size: 14px; }
+        .code { font-size: 18px; font-weight: bold; color: #00d2c4; letter-spacing: 2px; }
+        
+        .btn {
+            display: block;
+            width: 100%;
+            background-color: #00bcd4;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 14px;
+            border-radius: 8px;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+        .btn:hover { background-color: #00e5ff; }
+        .btn-tg { background-color: #229ED9; color: #fff; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <div class="brand">SHARK EXCHANGE</div>
+        <div class="sub-brand">India’s Lowest-Cost Crypto Exchange</div>
+        
+        <div class="badge">Last 30 Days Verified P&L</div>
+        <div class="profit">+₹1,889.86</div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <h4>Total Trades</h4>
+                <p>69</p>
+            </div>
+            <div class="stat-item">
+                <h4>Win Rate</h4>
+                <p style="color: #00e676;">76.47%</p>
+            </div>
+        </div>
+
+        <div class="referral-box">
+            Use Referral Code: <br>
+            <span class="code">BCC537</span>
+        </div>
+
+        <a href="#" class="btn">Trade On Shark Exchange (Lowest Fees)</a>
+        <a href="#" class="btn btn-tg">Join Free Trading Signals Telegram</a>
+    </div>
+</div>
+
+</body>
+</html>
